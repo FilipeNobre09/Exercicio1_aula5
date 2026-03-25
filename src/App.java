@@ -1,3 +1,7 @@
+// RA: 1261947790
+// Aluno: Filipe Emanuel Nobre Santos Nogueira
+//Data: 25/03/2026
+
 import java.util.Scanner;
 
 public class App {
